@@ -1,0 +1,16 @@
+.main{
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: cursive;
+    font-size: 30px;
+}
+span{
+    background-color: pink;
+    box-shadow: 0 0 30px 10px pink;
+}
+img{
+    height: 300px;
+    box-shadow: 0 0 30px 10px pink;
+}
